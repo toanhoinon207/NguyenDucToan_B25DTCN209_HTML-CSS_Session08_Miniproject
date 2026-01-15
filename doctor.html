@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Giới thiệu phòng khám nha khoa</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    </head>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }   
+        body{
+            font-family: Poppins, sans-serif;
+            background-color: #fff7ed;
+            color: #3f2a1d;
+        }
+        .header{
+            background-color: #fde68a;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        .header h1{
+            color: #78350f;
+            font-size: 36px;
+            font-weight: 750;
+            margin-bottom: 10px;
+        }
+        .header p{
+            margin: 10px;
+            font-size: 18px;
+        }
+        .menu{
+            background-color: #fed7aa;
+            text-align: center;
+            padding: 12px;
+        }
+        .menu a{
+            color: #7c2d12;
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+        .menu a:hover{
+            color: white;
+            background-color: #c2410c;
+            padding: 6px 10px;
+            border-radius: 6px;
+        }
+        .doctor{
+            padding: 50px 20px;
+            text-align: center;
+        }
+        .doctor h2{
+            font-size: 28px;
+            color: #92400e;
+            margin-bottom: 30px;
+        }
+        .list{
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+        }
+        .card{
+            background-color: white;
+            padding: 28px;
+            border-radius: 12px;
+            width: 250px;
+            transition: 0.3s;
+            color: #78350f;
+            margin-bottom: 10px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+        .card:hover{
+            transform: translateY(-8px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+            background-color: #f4ede4;
+        }
+        .card img{
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 12px;
+        }
+        footer{
+            background-color: #78350f;
+            color: #ffffff;
+            text-align: center;
+            padding: 20px;
+            margin-top: 55px;
+            line-height: 25px;
+        }
+    </style>
+    <body>
+        <header class="header">
+            <h1>Giới Thiệu Phòng Khám</h1>
+            <p>Uy tín - Chất lượng - Đồng hành cùng nụ cười Việt</p>
+        </header>
+        <nav class="menu">
+            <a href="./home.html">Trang chủ</a>
+            <a href="./introduce.html">Giới thiệu</a>
+            <a href="./doctor.html">Bác sĩ</a>
+        </nav>
+        <section class="doctor">
+            <h2>Gặp gỡ các bác sĩ của chúng tôi</h2>
+            <div class="list">
+                <div class="card">
+                    <img src="./BS A.jpg" alt="Bác sĩ A">
+                    <h3>BS. Nguyễn Thị A</h3>
+                    <p>Chuyên khoa Răng Hàm Mặt</p>
+                    <p style="color: #555555;">10+ năm kinh nghiệm</p>
+                </div>
+                <div class="card">
+                    <img src="./BS B.jpg" alt="Bác sĩ B">
+                    <h3>BS. Trần Thị B</h3>
+                    <p>Chuyên chỉnh nha</p>
+                    <p style="color: #555555;">8+ năm kinh nghiệm</p>
+                </div>
+                <div class="card">
+                    <img src="./BS C.jpg" alt="Bác sĩ C">
+                    <h3>BS. Lê Văn C</h3>
+                    <p>Nha khoa trẻ em</p>
+                    <p style="color: #555555;">6+ năm kinh nghiệm</p>
+                </div>
+            </div>
+        </section>
+        <footer>
+            <p>&copy; 2026 Trung tâm Nha khoa uy tín</p>
+            <p>Hotline: 0900 111 222</p>
+        </footer>
+    </body>
+</html>
